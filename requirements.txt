@@ -1,0 +1,9 @@
+# Core Dependencies
+python-dateutil>=2.8.0
+
+# Note: tkinter is built-in with Python on macOS
+# Note: Pillow is optional - only needed for PNG export feature
+# To install Pillow later if needed: pip install Pillow
+
+# The application will run with just python-dateutil
+# All other features use Python standard library
